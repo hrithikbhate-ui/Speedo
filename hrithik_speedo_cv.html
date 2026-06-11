@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hrithik Bhate — Speedo · Pentland Brands</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:#000;font-family:'Inter',sans-serif;color:#fff;}
+.page{max-width:600px;margin:0 auto;}
+.nav{padding:16px 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1a1a1a;}
+.nav-logo{font-size:11px;font-weight:700;color:#fff;letter-spacing:0.2em;text-transform:uppercase;}
+.nav-sub{font-size:9px;color:#444;letter-spacing:0.15em;text-transform:uppercase;}
+.nav-right{font-size:10px;color:#444;letter-spacing:0.1em;}
+.hero{padding:60px 28px 48px;border-bottom:1px solid #1a1a1a;}
+.hero-eyebrow{font-size:10px;font-weight:700;color:#666;letter-spacing:0.3em;text-transform:uppercase;margin-bottom:16px;}
+.hero-name{font-size:56px;font-weight:900;color:#fff;letter-spacing:-2px;line-height:0.9;text-transform:uppercase;margin-bottom:16px;}
+.hero-tagline{font-size:14px;font-weight:300;color:#666;letter-spacing:0.05em;line-height:1.6;max-width:400px;margin-bottom:28px;font-style:italic;}
+.hero-ctas{display:flex;gap:10px;flex-wrap:wrap;}
+.cta-primary{background:#fff;color:#000;font-size:11px;font-weight:700;padding:12px 24px;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;border:none;}
+.cta-secondary{background:transparent;color:#fff;font-size:11px;font-weight:700;padding:12px 24px;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;border:1px solid #333;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #1a1a1a;}
+.stat{padding:20px 8px;text-align:center;border-right:1px solid #1a1a1a;}
+.stat:last-child{border-right:none;}
+.sn{font-size:28px;font-weight:900;color:#fff;line-height:1;}
+.sl{font-size:9px;color:#444;text-transform:uppercase;letter-spacing:0.15em;margin-top:4px;}
+.pull-quote{padding:36px 28px;border-bottom:1px solid #1a1a1a;}
+.pq{font-size:18px;font-weight:300;color:#fff;line-height:1.5;font-style:italic;letter-spacing:0.01em;}
+.pq-attr{font-size:10px;color:#444;letter-spacing:0.2em;text-transform:uppercase;margin-top:12px;}
+.sec{padding:32px 28px;border-bottom:1px solid #1a1a1a;}
+.sec-head{font-size:9px;font-weight:700;color:#444;letter-spacing:0.3em;text-transform:uppercase;margin-bottom:20px;}
+.exp-item{padding:16px 0;border-bottom:1px solid #111;cursor:pointer;}
+.exp-item:last-child{border-bottom:none;}
+.exp-h{display:flex;align-items:flex-start;gap:14px;}
+.exp-num{font-size:10px;font-weight:700;color:#333;width:24px;flex-shrink:0;padding-top:3px;}
+.exp-info{flex:1;}
+.exp-title{font-size:16px;font-weight:700;color:#fff;margin-bottom:2px;letter-spacing:-0.3px;}
+.exp-sub{font-size:11px;color:#444;letter-spacing:0.05em;}
+.exp-arr{font-size:14px;color:#333;padding-top:2px;transition:transform 0.2s;}
+.exp-arr.open{transform:rotate(90deg);color:#fff;}
+.exp-expand{display:none;padding:12px 0 4px 38px;}
+.exp-expand.open{display:block;}
+.ep{display:flex;gap:8px;margin-bottom:6px;}
+.ed{color:#fff;font-size:10px;flex-shrink:0;margin-top:2px;}
+.et{font-size:12px;color:#666;line-height:1.6;}
+.et strong{color:#ccc;font-weight:500;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#111;}
+.tc-box{background:#000;padding:20px;}
+.tc-label{font-size:9px;font-weight:700;color:#333;letter-spacing:0.25em;text-transform:uppercase;margin-bottom:8px;}
+.tc-title{font-size:14px;font-weight:700;color:#fff;margin-bottom:4px;}
+.tc-text{font-size:11px;color:#555;line-height:1.5;}
+.skills{display:flex;flex-wrap:wrap;gap:6px;}
+.skill{border:1px solid #222;padding:5px 12px;font-size:10px;color:#555;letter-spacing:0.05em;}
+.contact-bar{padding:24px 28px;border-top:1px solid #1a1a1a;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;}
+.contact-left{font-size:11px;color:#444;line-height:1.8;}
+.contact-left a{color:#fff;text-decoration:none;}
+.contact-right{font-size:10px;font-weight:700;color:#333;letter-spacing:0.15em;text-transform:uppercase;text-align:right;}
+.bottom-strip{background:#000;border-top:1px solid #1a1a1a;padding:14px 28px;display:flex;justify-content:space-between;align-items:center;}
+.bs-left{font-size:9px;color:#333;letter-spacing:0.2em;text-transform:uppercase;}
+.bs-right{font-size:9px;color:#333;letter-spacing:0.2em;text-transform:uppercase;}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="nav">
+    <div>
+      <div class="nav-logo">Pentland Brands</div>
+      <div class="nav-sub">Career application · Speedo</div>
+    </div>
+    <div class="nav-right">Global Brand Partnerships</div>
+  </div>
+
+  <div class="hero">
+    <div class="hero-eyebrow">Candidate · Brand Partnerships · Farringdon, London · Hybrid</div>
+    <div class="hero-name">Hrithik<br>Bhate</div>
+    <div class="hero-tagline">"In truth, I've always found more joy in well-told stories than in real life."</div>
+    <div class="hero-ctas">
+      <button class="cta-primary">View application</button>
+      <button class="cta-secondary">Immediately available</button>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="sn">7+</div><div class="sl">Years exp</div></div>
+    <div class="stat"><div class="sn">75+</div><div class="sl">Partners</div></div>
+    <div class="stat"><div class="sn">20+</div><div class="sl">Markets</div></div>
+    <div class="stat"><div class="sn">£60K</div><div class="sl">Budget</div></div>
+  </div>
+
+  <div class="pull-quote">
+    <div class="pq">Sport isn't a category I work in. It's how I live. I'm a national-level cricketer, a runner, a tennis player — and the founder of PlayNeutral, a climate tech platform built specifically for professional sport. Speedo has been part of my world since I first learned to swim. That's not a cover letter line. That's just true.</div>
+    <div class="pq-attr">— Hrithik Bhate, Global Brand Partnerships Manager</div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head">Experience — tap to expand</div>
+    <div class="exp-item" onclick="tog('e1',this)">
+      <div class="exp-h">
+        <div class="exp-num">01</div>
+        <div class="exp-info"><div class="exp-title">PlayNeutral</div><div class="exp-sub">Brand Partnerships Lead · 2025–now · Climate tech · Sports sustainability</div></div>
+        <div class="exp-arr">›</div>
+      </div>
+      <div class="exp-expand" id="e1">
+        <div class="ep"><div class="ed">—</div><div class="et"><strong>ESG sponsorship frameworks</strong> built from zero — identifying, developing and activating partnerships with professional sports clubs across Europe</div></div>
+        <div class="ep"><div class="ed">—</div><div class="et"><strong>Compelling partnership proposals</strong> — articulating mutual value, brand fit and activation opportunities for each partner</div></div>
+        <div class="ep"><div class="ed">—</div><div class="et"><strong>Primary relationship owner</strong> for all external partner and commercial conversations</div></div>
+      </div>
+    </div>
+    <div class="exp-item" onclick="tog('e2',this)">
+      <div class="exp-h">
+        <div class="exp-num">02</div>
+        <div class="exp-info"><div class="exp-title">The Londoner</div><div class="exp-sub">Media & Comms Manager · 2024–25 · 5-star luxury hotel</div></div>
+        <div class="exp-arr">›</div>
+      </div>
+      <div class="exp-expand" id="e2">
+        <div class="ep"><div class="ed">—</div><div class="et"><strong>25% earned media growth</strong> — brand activations, press partnerships and experiential events</div></div>
+        <div class="ep"><div class="ed">—</div><div class="et"><strong>£60K+ budget managed</strong> — agencies, press, events, full ROI reporting</div></div>
+        <div class="ep"><div class="ed">—</div><div class="et"><strong>Day-to-day partner management</strong> — every activation delivered to the highest standard</div></div>
+      </div>
+    </div>
+    <div class="exp-item" onclick="tog('e3',this)">
+      <div class="exp-h">
+        <div class="exp-num">03</div>
+        <div class="exp-info"><div class="exp-title">Worshipful Society of Apothecaries</div><div class="exp-sub">Comms & Engagement · 2023–24 · 75+ global partnerships</div></div>
+        <div class="exp-arr">›</div>
+      </div>
+      <div class="exp-expand" id="e3">
+        <div class="ep"><div class="ed">—</div><div class="et"><strong>75+ global partnerships</strong> — NGOs, military organisations and 45 UK universities</div></div>
+        <div class="ep"><div class="ed">—</div><div class="et"><strong>30% PR uplift</strong> and 20% event ticketing growth through partnership-led activation</div></div>
+      </div>
+    </div>
+    <div class="exp-item" onclick="tog('e4',this)">
+      <div class="exp-h">
+        <div class="exp-num">04</div>
+        <div class="exp-info"><div class="exp-title">Uhomes</div><div class="exp-sub">Global Marketing · 2022–23 · 20+ markets</div></div>
+        <div class="exp-arr">›</div>
+      </div>
+      <div class="exp-expand" id="e4">
+        <div class="ep"><div class="ed">—</div><div class="et"><strong>50% lead growth</strong> across 20+ markets — partner campaigns acquiring 300+ new customers</div></div>
+        <div class="ep"><div class="ed">—</div><div class="et"><strong>University and distributor partnerships</strong> across global markets</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="tc-box"><div class="tc-label">Sport is personal</div><div class="tc-title">National-level cricketer</div><div class="tc-text">Tennis player and runner. I don't just understand sports audiences — I am one.</div></div>
+    <div class="tc-box"><div class="tc-label">Brand connection</div><div class="tc-title">Speedo since childhood</div><div class="tc-text">The brand is inseparable from what swimming has always meant to me.</div></div>
+    <div class="tc-box"><div class="tc-label">Founder</div><div class="tc-title">PlayNeutral</div><div class="tc-text">Built a sports sustainability platform from zero — partnerships that carry a mission.</div></div>
+    <div class="tc-box"><div class="tc-label">Creative instinct</div><div class="tc-title">Award-winning stand-up</div><div class="tc-text">Knows how to read a room and make an idea land with any audience.</div></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head">Skills & tools</div>
+    <div class="skills">
+      <span class="skill">Brand partnerships</span>
+      <span class="skill">Partnership activation</span>
+      <span class="skill">Sports marketing</span>
+      <span class="skill">ESG frameworks</span>
+      <span class="skill">PR & earned media</span>
+      <span class="skill">Stakeholder management</span>
+      <span class="skill">Cultural trends</span>
+      <span class="skill">Budget management</span>
+      <span class="skill">Agency management</span>
+      <span class="skill">Global campaigns</span>
+      <span class="skill">HubSpot</span>
+      <span class="skill">GA4</span>
+      <span class="skill">SEMrush</span>
+    </div>
+  </div>
+
+  <div class="contact-bar">
+    <div class="contact-left">
+      <a href="mailto:hrithikbhate@gmail.com">hrithikbhate@gmail.com</a> · 07883332931<br>
+      MSc Advertising & Marketing · Nottingham Trent · Founder @ PlayNeutral
+    </div>
+    <div class="contact-right">Visa sponsorship<br>required</div>
+  </div>
+
+  <div class="bottom-strip">
+    <div class="bs-left">Pentland Brands · Speedo · Global Brand Partnerships</div>
+    <div class="bs-right">Pioneering brands that make life better</div>
+  </div>
+
+</div>
+<script>
+function tog(id,row){
+  const p=document.getElementById(id);
+  const arr=row.querySelector('.exp-arr');
+  const open=p.classList.contains('open');
+  document.querySelectorAll('.exp-expand').forEach(e=>e.classList.remove('open'));
+  document.querySelectorAll('.exp-arr').forEach(a=>a.classList.remove('open'));
+  if(!open){p.classList.add('open');arr.classList.add('open');}
+}
+</script>
+</body>
+</html>
